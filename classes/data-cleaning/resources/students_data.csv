@@ -1,0 +1,14 @@
+Name,Age,Email,Score,EnrollmentDate
+Alice,25,alice@example.com,85,2023-01-15
+Bob,,bob@example.com,90,2023-02-20
+Charlie,23,charlie@example.com,,2023-03-12
+David,30,david@example.com,88,2023-04-18
+Eve,22,eve@example.com,72,2023-05-23
+Frank,28,frank@example.com,95,2023-06-05
+Grace,27,grace@example.com,89,2023-07-11
+Hannah,23,hannah@example.com,,2023-08-29
+Ian,29,ian@example.com,76,2023-09-10
+Jack,31,jack@example.com,90,2023-10-01
+Alice,25,alice@example.com,85,2023-01-15
+Kate,,kate@example.com,67,2023-11-22
+Louis,34,,83,2023-12-30
